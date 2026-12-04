@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ositos de Goma — Vocabulario del Motor">
+  <rect width="512" height="512" rx="108" fill="#0f172a" />
+  <rect x="44" y="44" width="424" height="424" rx="82" fill="none" stroke="#1e293b" stroke-width="6" />
+  <!-- Orejas -->
+  <circle cx="176" cy="166" r="46" fill="#f8fafc" />
+  <circle cx="336" cy="166" r="46" fill="#f8fafc" />
+  <circle cx="176" cy="166" r="24" fill="#3b82f6" />
+  <circle cx="336" cy="166" r="24" fill="#ef4444" />
+  <!-- Cabeza y cuerpo -->
+  <circle cx="256" cy="224" r="92" fill="#f8fafc" />
+  <rect x="172" y="290" width="168" height="122" rx="64" fill="#f8fafc" />
+  <!-- Ojos y hocico -->
+  <circle cx="222" cy="212" r="11" fill="#0f172a" />
+  <circle cx="290" cy="212" r="11" fill="#0f172a" />
+  <ellipse cx="256" cy="244" rx="28" ry="20" fill="#e2e8f0" />
+  <circle cx="256" cy="238" r="9" fill="#0f172a" />
+  <!-- Tríada tricolor R-A-B -->
+  <circle cx="220" cy="352" r="16" fill="#ef4444" />
+  <circle cx="256" cy="352" r="16" fill="#eab308" />
+  <circle cx="292" cy="352" r="16" fill="#2563eb" />
+</svg>
